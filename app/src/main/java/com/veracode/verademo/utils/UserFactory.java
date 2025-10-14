@@ -38,11 +38,9 @@ public class UserFactory {
 		InputStream decodedstream = Base64.getDecoder().wrap(stream);
 		ObjectInputStream in;
 		try {
-			/* START EXAMPLE VULNERABILITY */
 			in = new ObjectInputStream(decodedstream);
 			User user = (User) in.readObject();
 			in.close();
-			/* END EXAMPLE VULNERABILITY */
 
 			return user;
 
