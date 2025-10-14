@@ -1,15 +1,8 @@
 CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') in VeraDemo
 ========================================================================================================
 
-VeraDemo uses untrusted data in concatenation of SQL queries.
-This leaves the application vulnerable to malicious users injecting
-their own SQL components.
-
-Exploit
--------
-1. Go to /verademo/login
-2. For Username fill in: admin' or 1 -- 
-3. Observe that you can bypass authentication and log in as the admin user.
+VeraDemo uses untrusted data in the construction of SQL queries.
+This can lead to potential security issues if not handled properly.
 
 Mitigate
 --------
