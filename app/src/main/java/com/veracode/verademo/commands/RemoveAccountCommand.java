@@ -19,11 +19,6 @@ public class RemoveAccountCommand implements BlabberCommand {
 		this.connect = connect;
 	}
 
-	/*
-	 * (non-Javadoc)
-	 * 
-	 * @see com.veracode.verademo.commands.Command#execute()
-	 */
 	@Override
 	public void execute(String blabberUsername) {
 		String sqlQuery = "DELETE FROM listeners WHERE blabber=? OR listener=?;";
